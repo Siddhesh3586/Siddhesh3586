@@ -87,9 +87,6 @@
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Siddhesh3586&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Siddhesh3586&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub trophies"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Siddhesh3586&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=4ADE80&line=38BDF8&point=FFFFFF" width="100%" alt="Contribution activity graph"/>
 
 </div>
 
