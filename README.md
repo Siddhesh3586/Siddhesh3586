@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F2027,50:203A43,100:2C5364&text=SIDDHESH&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%C2%B7%20AI%20Builder%20%C2%B7%20Shipping%20Live%20Every%20Day&descAlignY=58&descSize=17" width="100%" alt="Siddhesh banner"/>
+<img src="./banner.gif" width="100%" alt="Siddhesh Mahadik — animated banner"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
 [![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-34_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
@@ -84,6 +86,10 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siddhesh3586&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Top languages"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Siddhesh3586&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Siddhesh3586&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub trophies"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Siddhesh3586&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=4ADE80&line=38BDF8&point=FFFFFF" width="100%" alt="Contribution activity graph"/>
 
 </div>
 
