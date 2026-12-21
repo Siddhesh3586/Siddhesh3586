@@ -20,6 +20,7 @@
 
 | Project | What it does | Live |
 |---|---|---|
+| 🤖 **NEXUS AI** | Autonomous backend agent — plain English/Hinglish commands, plans, checks permissions, executes, verifies, with Approval Center + audit logs | [Open](https://siddhesh3586.github.io/nexus-ai/) |
 | 🏠 **FlatLink** | AI WhatsApp real-estate SaaS — agent sends property photos, gets a shareable property website instantly | [Open](https://siddhesh3586.github.io/flatlink/) |
 | 🎬 **VIRALCUT AI** | Automatic video clipping platform — long videos in, viral clips out | [Open](https://siddhesh3586.github.io/viralcut-ai/) |
 | ✂️ **ClipForge** | Clipping agency website with plans, booking and WhatsApp automation | [Open](https://siddhesh3586.github.io/clipforge-clipping/) |
