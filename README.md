@@ -16,6 +16,12 @@
 
 ---
 
+## 👋 Start Here — Best Of
+
+New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github.io/nexus-ai/) · [🏠 **FlatLink**](https://siddhesh3586.github.io/flatlink/) · [🪐 **Antariksh**](https://siddhesh3586.github.io/solar-system-explorer/)
+
+---
+
 ## 🚀 Flagship Products
 
 | Project | What it does | Live |
@@ -30,43 +36,76 @@
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🛠️ Daily Builds — Tools People Actually Use
+## 🗂️ All 39 Projects, By Category
 
-<div align="center">
+### 🤖 AI Products (6)
 
-[![Expense Tracker](https://img.shields.io/badge/💰_Expense_Tracker-0F766E?style=flat-square)](https://siddhesh3586.github.io/expense-tracker/)
-[![Habit Tracker](https://img.shields.io/badge/🔥_Habit_Tracker-EA580C?style=flat-square)](https://siddhesh3586.github.io/habit-tracker/)
-[![Resume Builder](https://img.shields.io/badge/📝_Resume_Builder-1D4ED8?style=flat-square)](https://siddhesh3586.github.io/resume-builder/)
-[![Invoice Generator](https://img.shields.io/badge/🧾_Invoice_Generator-7C3AED?style=flat-square)](https://siddhesh3586.github.io/invoice-generator/)
-[![EMI Calculator](https://img.shields.io/badge/🏦_EMI_Calculator-0369A1?style=flat-square)](https://siddhesh3586.github.io/emi-calculator/)
-[![Stock Watchlist](https://img.shields.io/badge/📈_Stock_Watchlist-15803D?style=flat-square)](https://siddhesh3586.github.io/stock-watchlist/)
-[![AI Prompt Library](https://img.shields.io/badge/🤖_AI_Prompt_Library-111827?style=flat-square)](https://siddhesh3586.github.io/ai-prompt-library/)
-[![Quiz App](https://img.shields.io/badge/🧠_Quiz_App-DB2777?style=flat-square)](https://siddhesh3586.github.io/quiz-app/)
-[![Recipe Finder](https://img.shields.io/badge/🍳_Recipe_Finder-C2410C?style=flat-square)](https://siddhesh3586.github.io/recipe-finder/)
-[![Movie Watchlist](https://img.shields.io/badge/🎬_Movie_Watchlist-312E81?style=flat-square)](https://siddhesh3586.github.io/movie-watchlist/)
-[![Pomodoro](https://img.shields.io/badge/🍅_Pomodoro_Timer-DC2626?style=flat-square)](https://siddhesh3586.github.io/pomodoro-timer/)
-[![Typing Test](https://img.shields.io/badge/⌨️_TypeDost-334155?style=flat-square)](https://siddhesh3586.github.io/typing-speed-test/)
-[![Color Palette](https://img.shields.io/badge/🎨_RangDost-9333EA?style=flat-square)](https://siddhesh3586.github.io/color-palette-generator/)
-[![Kanban](https://img.shields.io/badge/📌_KaamBoard-0E7490?style=flat-square)](https://siddhesh3586.github.io/kaamboard/)
-[![Password Generator](https://img.shields.io/badge/🔐_TaalaDost-1F2937?style=flat-square)](https://siddhesh3586.github.io/password-generator/)
-[![Markdown Editor](https://img.shields.io/badge/✎_Likho-44403C?style=flat-square)](https://siddhesh3586.github.io/markdown-editor/)
-[![Fitness Planner](https://img.shields.io/badge/💪_FitDost-65A30D?style=flat-square)](https://siddhesh3586.github.io/bmi-fitness-planner/)
-[![Drawing Canvas](https://img.shields.io/badge/🎨_ChitraDost-B45309?style=flat-square)](https://siddhesh3586.github.io/drawing-canvas/)
-[![2048](https://img.shields.io/badge/🧩_JodDost_2048-92400E?style=flat-square)](https://siddhesh3586.github.io/2048-game/)
-[![Flashcards](https://img.shields.io/badge/🃏_YaadDost-0F766E?style=flat-square)](https://siddhesh3586.github.io/study-flashcards/)
-[![Trip Planner](https://img.shields.io/badge/✈️_SafarDost-0284C7?style=flat-square)](https://siddhesh3586.github.io/trip-planner/)
-[![World Clock](https://img.shields.io/badge/🌍_SamayDost-1E3A8A?style=flat-square)](https://siddhesh3586.github.io/world-clock/)
-[![Image Compressor](https://img.shields.io/badge/🖼️_TasveerDost-6D28D9?style=flat-square)](https://siddhesh3586.github.io/image-compressor/)
-[![Currency Converter](https://img.shields.io/badge/💱_BadliDost-047857?style=flat-square)](https://siddhesh3586.github.io/currency-converter/)
-[![Meditation](https://img.shields.io/badge/🧘_SaansDost-0D9488?style=flat-square)](https://siddhesh3586.github.io/meditation-app/)
-[![Unit Converter](https://img.shields.io/badge/📏_NaapDost-475569?style=flat-square)](https://siddhesh3586.github.io/unit-converter/)
-[![Cricket Scoreboard](https://img.shields.io/badge/🏏_ScoreDost-166534?style=flat-square)](https://siddhesh3586.github.io/cricket-scoreboard/)
-[![Bill Splitter](https://img.shields.io/badge/🧾_BaantDost-B45309?style=flat-square)](https://siddhesh3586.github.io/bill-splitter/)
-[![Text Tools](https://img.shields.io/badge/Aa_ShabdDost-7C2D12?style=flat-square)](https://siddhesh3586.github.io/text-tools/)
-[![Snake Game](https://img.shields.io/badge/🐍_SaanpDost-3F6212?style=flat-square)](https://siddhesh3586.github.io/snake-game/)
-[![NEXUS AI](https://img.shields.io/badge/🤖_NEXUS_AI-0D1417?style=flat-square)](https://siddhesh3586.github.io/nexus-ai/)
+| Project | What it does | Live |
+|---|---|---|
+| 🤖 **NEXUS AI** | Autonomous backend agent — Hinglish/English commands, Approval Center, audit logs | [Open](https://siddhesh3586.github.io/nexus-ai/) |
+| 🏠 **FlatLink** | AI WhatsApp real-estate SaaS — property details in, shareable property website out | [Open](https://siddhesh3586.github.io/flatlink/) |
+| 🎬 **VIRALCUT AI** | Automatic video clipping platform — long videos in, viral clips out | [Open](https://siddhesh3586.github.io/viralcut-ai/) |
+| 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
+| 🎙️ **Speedu Voice** | Hindi/English voice assistant — opens sites, notes, reminders, search | [Open](https://siddhesh3586.github.io/speedu-voice/) |
+| 💡 **AI Prompt Library** | Searchable prompt collection with categories and one-tap copy | [Open](https://siddhesh3586.github.io/ai-prompt-library/) |
 
-</div>
+### 💼 Business & SaaS (6)
+
+| Project | What it does | Live |
+|---|---|---|
+| ✂️ **ClipForge** | Clipping agency site — plans, booking and WhatsApp automation | [Open](https://siddhesh3586.github.io/clipforge-clipping/) |
+| 🛒 **SidStore** | E-commerce store — cart, wishlist, checkout and admin panel | [Open](https://siddhesh3586.github.io/sidstore-ecommerce/) |
+| 📹 **RakshaCam** | CCTV motion detection, auto-saved clips + Hikvision/Dahua NVR bridge | [Open](https://siddhesh3586.github.io/rakshacam-cctv/) |
+| 🧾 **Invoice Generator** | GST invoices with CGST/SGST, amount in words and PAID stamp | [Open](https://siddhesh3586.github.io/invoice-generator/) |
+| 📝 **Resume Builder** | Live A4 preview, 4 templates and completeness checklist | [Open](https://siddhesh3586.github.io/resume-builder/) |
+| 📌 **KaamBoard** | Kanban to-do board — drag, search and get kaam done | [Open](https://siddhesh3586.github.io/kaamboard/) |
+
+### 💰 Money & Finance (5)
+
+| Project | What it does | Live |
+|---|---|---|
+| 💰 **Expense Tracker** | Income/expense tracking with category bars and search | [Open](https://siddhesh3586.github.io/expense-tracker/) |
+| 🏦 **EMI Calculator** | Loan EMI, interest and amortisation — bina headache | [Open](https://siddhesh3586.github.io/emi-calculator/) |
+| 📈 **Stock Watchlist** | Holdings, P&L, alerts and SIP/goal calculators | [Open](https://siddhesh3586.github.io/stock-watchlist/) |
+| 💱 **BadliDost** | Currency converter — 18 currencies, fees and your own rates | [Open](https://siddhesh3586.github.io/currency-converter/) |
+| 🧾 **BaantDost** | Bill splitter with smart settlement — kharcha baanto, dosti pakki | [Open](https://siddhesh3586.github.io/bill-splitter/) |
+
+### 🧰 Everyday Tools (9)
+
+| Project | What it does | Live |
+|---|---|---|
+| 🔥 **Habit Tracker** | Daily habits, streaks and weekly progress | [Open](https://siddhesh3586.github.io/habit-tracker/) |
+| 🍅 **Pomodoro Timer** | Focus sessions, breaks and progress rings | [Open](https://siddhesh3586.github.io/pomodoro-timer/) |
+| 🔐 **TaalaDost** | Strong passwords and passphrases in one click | [Open](https://siddhesh3586.github.io/password-generator/) |
+| 💪 **FitDost** | BMI, calories, protein, water and workout planner | [Open](https://siddhesh3586.github.io/bmi-fitness-planner/) |
+| ✈️ **SafarDost** | Trip budget and itinerary planner for Indian getaways | [Open](https://siddhesh3586.github.io/trip-planner/) |
+| 🌍 **SamayDost** | 25-city world clock and best-meeting-time finder | [Open](https://siddhesh3586.github.io/world-clock/) |
+| 🖼️ **TasveerDost** | In-browser image compressor — WhatsApp/Form presets | [Open](https://siddhesh3586.github.io/image-compressor/) |
+| 🧘 **SaansDost** | Guided breathing, box/4-7-8 patterns and streaks | [Open](https://siddhesh3586.github.io/meditation-app/) |
+| 📏 **NaapDost** | 63 units incl. quintal, tola, guntha and gaj | [Open](https://siddhesh3586.github.io/unit-converter/) |
+
+### 📚 Learn & Create (7)
+
+| Project | What it does | Live |
+|---|---|---|
+| ⌨️ **TypeDost** | Typing speed test — WPM, accuracy and visual keyboard | [Open](https://siddhesh3586.github.io/typing-speed-test/) |
+| 🃏 **YaadDost** | 3D flip flashcards, streaks and quiz mode | [Open](https://siddhesh3586.github.io/study-flashcards/) |
+| 🎨 **ChitraDost** | Drawing canvas — brushes, shapes, fill, templates, gallery | [Open](https://siddhesh3586.github.io/drawing-canvas/) |
+| ✎ **Likho** | Markdown editor — live preview, templates, export | [Open](https://siddhesh3586.github.io/markdown-editor/) |
+| 🎨 **RangDost** | Color palette generator — 8 harmony modes, lock and save | [Open](https://siddhesh3586.github.io/color-palette-generator/) |
+| 🍳 **Recipe Finder** | 24 recipes, fridge matching, cooking mode and scaler | [Open](https://siddhesh3586.github.io/recipe-finder/) |
+| Aa **ShabdDost** | Text tools studio — count, readability, case and cleanup | [Open](https://siddhesh3586.github.io/text-tools/) |
+
+### 🎮 Games & Fun (6)
+
+| Project | What it does | Live |
+|---|---|---|
+| 🧩 **JodDost 2048** | 2048 puzzle — swipe, undo, themes and goal ladder | [Open](https://siddhesh3586.github.io/2048-game/) |
+| 🐍 **SaanpDost** | Snake game — 3 modes, golden bonus, skins and top scores | [Open](https://siddhesh3586.github.io/snake-game/) |
+| 🧠 **Quiz App** | 72 questions, daily challenge, streaks and lifelines | [Open](https://siddhesh3586.github.io/quiz-app/) |
+| 🏏 **ScoreDost** | Ball-by-ball cricket scoring with chase CRR/RRR | [Open](https://siddhesh3586.github.io/cricket-scoreboard/) |
+| 🎬 **Movie Watchlist** | 24 films, watchlist, ratings and a Tonight-picker | [Open](https://siddhesh3586.github.io/movie-watchlist/) |
+| 🪐 **Antariksh** | Animated solar system — tap a planet, hear its story | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
 ## 💻 Tech I Build With
 
