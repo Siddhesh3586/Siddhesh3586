@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-34_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-36_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**34 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**36 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -59,6 +59,8 @@
 [![Currency Converter](https://img.shields.io/badge/💱_BadliDost-047857?style=flat-square)](https://siddhesh3586.github.io/currency-converter/)
 [![Meditation](https://img.shields.io/badge/🧘_SaansDost-0D9488?style=flat-square)](https://siddhesh3586.github.io/meditation-app/)
 [![Unit Converter](https://img.shields.io/badge/📏_NaapDost-475569?style=flat-square)](https://siddhesh3586.github.io/unit-converter/)
+[![Cricket Scoreboard](https://img.shields.io/badge/🏏_ScoreDost-166534?style=flat-square)](https://siddhesh3586.github.io/cricket-scoreboard/)
+[![Bill Splitter](https://img.shields.io/badge/🧾_BaantDost-B45309?style=flat-square)](https://siddhesh3586.github.io/bill-splitter/)
 
 </div>
 
