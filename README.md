@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-38_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-39_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**38 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**39 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -63,6 +63,7 @@
 [![Bill Splitter](https://img.shields.io/badge/🧾_BaantDost-B45309?style=flat-square)](https://siddhesh3586.github.io/bill-splitter/)
 [![Text Tools](https://img.shields.io/badge/Aa_ShabdDost-7C2D12?style=flat-square)](https://siddhesh3586.github.io/text-tools/)
 [![Snake Game](https://img.shields.io/badge/🐍_SaanpDost-3F6212?style=flat-square)](https://siddhesh3586.github.io/snake-game/)
+[![NEXUS AI](https://img.shields.io/badge/🤖_NEXUS_AI-0D1417?style=flat-square)](https://siddhesh3586.github.io/nexus-ai/)
 
 </div>
 
