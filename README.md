@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-52_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-53_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**52 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**53 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -18,17 +18,17 @@
      CELEBRATION MILESTONE — FUTURE EDITORS / DAILY RUNS:
      Update ONLY this block as the count rises toward 100:
      heading count, badge count, filled blocks (1 block = 10),
-     and the "52 / 100" text. Goal 100 by 30 Dec 2026.
+     and the "53 / 100" text. Goal 100 by 30 Dec 2026.
      ============================================================ -->
 <div align="center">
 
-## 🎉 52 Live Projects!
+## 🎉 53 Live Projects!
 
-[![Milestone](https://img.shields.io/badge/🎉_Milestone-52_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Milestone](https://img.shields.io/badge/🎉_Milestone-53_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
 
-**52 done · 48 to go** 🚀
+**53 done · 47 to go** 🚀
 
-`█████░░░░░` **52 / 100**
+`█████░░░░░` **53 / 100**
 
 **Next stop: 100 live projects by 30 Dec 2026** 🎯
 
@@ -59,7 +59,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🗂️ All 52 Projects, By Category
+## 🗂️ All 53 Projects, By Category
 
 ### 🤖 AI Products (6)
 
@@ -116,10 +116,11 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 🧘 **CalmBreath** | Guided breathing, box/4-7-8 patterns and streaks | [Open](https://siddhesh3586.github.io/meditation-app/) |
 | 📏 **UnitConvert Pro** | 63 units incl. quintal, tola, guntha and gaj | [Open](https://siddhesh3586.github.io/unit-converter/) |
 
-### 📚 Learn & Create (9)
+### 📚 Learn & Create (10)
 
 | Project | What it does | Live |
 |---|---|---|
+| 📚 **BookVault** | Personal reading library — shelves, progress, star ratings, yearly goal, daily page log + insights | [Open](https://siddhesh3586.github.io/book-vault/) |
 | 💍 **WeddingInvite Studio** | Wedding invitation maker — 4 themes, countdown, guest link + RSVP | [Open](https://siddhesh3586.github.io/wedding-invitation/) |
 | ⌨️ **TypeMetrics** | Typing speed test — WPM, accuracy and visual keyboard | [Open](https://siddhesh3586.github.io/typing-speed-test/) |
 | 🃏 **RecallCards** | 3D flip flashcards, streaks and quiz mode | [Open](https://siddhesh3586.github.io/study-flashcards/) |
