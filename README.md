@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-45_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-46_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**45 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**46 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -36,7 +36,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🗂️ All 45 Projects, By Category
+## 🗂️ All 46 Projects, By Category
 
 ### 🤖 AI Products (6)
 
@@ -60,7 +60,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📝 **Resume Builder** | Live A4 preview, 4 templates and completeness checklist | [Open](https://siddhesh3586.github.io/resume-builder/) |
 | 📌 **TaskBoard** | Kanban to-do board — drag, search and get kaam done | [Open](https://siddhesh3586.github.io/kaamboard/) |
 
-### 💰 Money & Finance (6)
+### 💰 Money & Finance (7)
 
 | Project | What it does | Live |
 |---|---|---|
@@ -70,6 +70,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 💱 **FX Converter** | Currency converter — 18 currencies, fees and your own rates | [Open](https://siddhesh3586.github.io/currency-converter/) |
 | 🧾 **SplitBill** | Bill splitter with smart settlement — smart settlement | [Open](https://siddhesh3586.github.io/bill-splitter/) |
 | 🌱 **WealthSIP** | SIP & wealth planner — step-up, crorepati goal, growth chart | [Open](https://siddhesh3586.github.io/sip-calculator/) |
+| 🏠 **Airbnb Insights** | Power BI-style Airbnb analytics — pricing, occupancy, DAX measures, seasonal insights | [Open](https://siddhesh3586.github.io/airbnb-dashboard/) |
 
 ### 🧰 Everyday Tools (12)
 
