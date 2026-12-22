@@ -14,6 +14,29 @@
 
 </div>
 
+<!-- ============================================================
+     CELEBRATION MILESTONE — FUTURE EDITORS / DAILY RUNS:
+     Update ONLY this block as the count rises toward 100:
+     heading count, badge count, filled blocks (1 block = 10),
+     and the "50 / 100" text. Goal 100 by 30 Dec 2026.
+     ============================================================ -->
+<div align="center">
+
+## 🎉 50 Live Projects!
+
+[![Milestone](https://img.shields.io/badge/🎉_Milestone-50_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
+
+**Halfway to 100!** 🚀
+
+`█████░░░░░` **50 / 100**
+
+**Next stop: 100 live projects by 30 Dec 2026** 🎯
+
+[🤖 NEXUS AI](https://siddhesh3586.github.io/nexus-ai/) · [🏠 FlatLink](https://siddhesh3586.github.io/flatlink/) · [🏠 Airbnb Insights](https://siddhesh3586.github.io/airbnb-dashboard/) · [🍜 Wok & Flame](https://siddhesh3586.github.io/wok-flame-game/) · [🪐 Antariksh](https://siddhesh3586.github.io/solar-system-explorer/)
+
+</div>
+<!-- /CELEBRATION MILESTONE -->
+
 ---
 
 ## 👋 Start Here — Best Of
