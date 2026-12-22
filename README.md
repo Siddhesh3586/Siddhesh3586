@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-48_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-49_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**48 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**49 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -36,7 +36,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🗂️ All 48 Projects, By Category
+## 🗂️ All 49 Projects, By Category
 
 ### 🤖 AI Products (6)
 
@@ -104,7 +104,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | Aa **TextStudio** | Text tools studio — count, readability, case and cleanup | [Open](https://siddhesh3586.github.io/text-tools/) |
 | 🧱 **Siddhesh Studio** | Playful personal portfolio — featured work, story, dark mode | [Open](https://siddhesh3586.github.io/siddhesh-studio/) |
 
-### 🎮 Games & Fun (7)
+### 🎮 Games & Fun (8)
 
 | Project | What it does | Live |
 |---|---|---|
@@ -115,6 +115,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 🎬 **Movie Watchlist** | 24 films, watchlist, ratings and a Tonight-picker | [Open](https://siddhesh3586.github.io/movie-watchlist/) |
 | 🪐 **Antariksh** | Animated solar system — tap a planet, hear its story | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 | 🃏 **MemoryMatch** | Memory match — 3 levels, 4 desi themes, combo score, daily challenge | [Open](https://siddhesh3586.github.io/memory-game/) |
+| 🍜 **Wok & Flame** | Cooking simulator — 25 dishes, drag ingredients, stir with the spoon, flick to toss | [Open](https://siddhesh3586.github.io/wok-flame-game/) |
 
 ## 💻 Tech I Build With
 
