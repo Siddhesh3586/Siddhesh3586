@@ -58,60 +58,60 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📹 **RakshaCam** | CCTV motion detection, auto-saved clips + Hikvision/Dahua NVR bridge | [Open](https://siddhesh3586.github.io/rakshacam-cctv/) |
 | 🧾 **Invoice Generator** | GST invoices with CGST/SGST, amount in words and PAID stamp | [Open](https://siddhesh3586.github.io/invoice-generator/) |
 | 📝 **Resume Builder** | Live A4 preview, 4 templates and completeness checklist | [Open](https://siddhesh3586.github.io/resume-builder/) |
-| 📌 **KaamBoard** | Kanban to-do board — drag, search and get kaam done | [Open](https://siddhesh3586.github.io/kaamboard/) |
+| 📌 **TaskBoard** | Kanban to-do board — drag, search and get kaam done | [Open](https://siddhesh3586.github.io/kaamboard/) |
 
 ### 💰 Money & Finance (6)
 
 | Project | What it does | Live |
 |---|---|---|
 | 💰 **Expense Tracker** | Income/expense tracking with category bars and search | [Open](https://siddhesh3586.github.io/expense-tracker/) |
-| 🏦 **EMI Calculator** | Loan EMI, interest and amortisation — bina headache | [Open](https://siddhesh3586.github.io/emi-calculator/) |
+| 🏦 **EMI Planner** | Loan EMI, interest and amortisation — bina headache | [Open](https://siddhesh3586.github.io/emi-calculator/) |
 | 📈 **Stock Watchlist** | Holdings, P&L, alerts and SIP/goal calculators | [Open](https://siddhesh3586.github.io/stock-watchlist/) |
-| 💱 **BadliDost** | Currency converter — 18 currencies, fees and your own rates | [Open](https://siddhesh3586.github.io/currency-converter/) |
-| 🧾 **BaantDost** | Bill splitter with smart settlement — kharcha baanto, dosti pakki | [Open](https://siddhesh3586.github.io/bill-splitter/) |
-| 🌱 **SIPDost** | SIP & wealth planner — step-up, crorepati goal, growth chart | [Open](https://siddhesh3586.github.io/sip-calculator/) |
+| 💱 **FX Converter** | Currency converter — 18 currencies, fees and your own rates | [Open](https://siddhesh3586.github.io/currency-converter/) |
+| 🧾 **SplitBill** | Bill splitter with smart settlement — smart settlement | [Open](https://siddhesh3586.github.io/bill-splitter/) |
+| 🌱 **WealthSIP** | SIP & wealth planner — step-up, crorepati goal, growth chart | [Open](https://siddhesh3586.github.io/sip-calculator/) |
 
 ### 🧰 Everyday Tools (12)
 
 | Project | What it does | Live |
 |---|---|---|
-| 🌙 **NeendDost** | Sleep tracker — 90-min cycles, sleep debt, weekly chart, wind-down | [Open](https://siddhesh3586.github.io/sleep-tracker/) |
-| 🛒 **KiranaDost** | Smart grocery list — budget meter, templates, WhatsApp share | [Open](https://siddhesh3586.github.io/grocery-list/) |
-| 📝 **NoteDost** | Smart notes — checklists, pin, tags, search, export | [Open](https://siddhesh3586.github.io/notes-app/) |
+| 🌙 **SleepTrack** | Sleep tracker — 90-min cycles, sleep debt, weekly chart, wind-down | [Open](https://siddhesh3586.github.io/sleep-tracker/) |
+| 🛒 **SmartGroceries** | Smart grocery list — budget meter, templates, WhatsApp share | [Open](https://siddhesh3586.github.io/grocery-list/) |
+| 📝 **SmartNotes** | Smart notes — checklists, pin, tags, search, export | [Open](https://siddhesh3586.github.io/notes-app/) |
 | 🔥 **Habit Tracker** | Daily habits, streaks and weekly progress | [Open](https://siddhesh3586.github.io/habit-tracker/) |
 | 🍅 **Pomodoro Timer** | Focus sessions, breaks and progress rings | [Open](https://siddhesh3586.github.io/pomodoro-timer/) |
-| 🔐 **TaalaDost** | Strong passwords and passphrases in one click | [Open](https://siddhesh3586.github.io/password-generator/) |
-| 💪 **FitDost** | BMI, calories, protein, water and workout planner | [Open](https://siddhesh3586.github.io/bmi-fitness-planner/) |
-| ✈️ **SafarDost** | Trip budget and itinerary planner for Indian getaways | [Open](https://siddhesh3586.github.io/trip-planner/) |
-| 🌍 **SamayDost** | 25-city world clock and best-meeting-time finder | [Open](https://siddhesh3586.github.io/world-clock/) |
-| 🖼️ **TasveerDost** | In-browser image compressor — WhatsApp/Form presets | [Open](https://siddhesh3586.github.io/image-compressor/) |
-| 🧘 **SaansDost** | Guided breathing, box/4-7-8 patterns and streaks | [Open](https://siddhesh3586.github.io/meditation-app/) |
-| 📏 **NaapDost** | 63 units incl. quintal, tola, guntha and gaj | [Open](https://siddhesh3586.github.io/unit-converter/) |
+| 🔐 **VaultKey** | Strong passwords and passphrases in one click | [Open](https://siddhesh3586.github.io/password-generator/) |
+| 💪 **VitalFit** | BMI, calories, protein, water and workout planner | [Open](https://siddhesh3586.github.io/bmi-fitness-planner/) |
+| ✈️ **TripBudget** | Trip budget and itinerary planner for Indian getaways | [Open](https://siddhesh3586.github.io/trip-planner/) |
+| 🌍 **WorldTime** | 25-city world clock and best-meeting-time finder | [Open](https://siddhesh3586.github.io/world-clock/) |
+| 🖼️ **PixelCompress** | In-browser image compressor — WhatsApp/Form presets | [Open](https://siddhesh3586.github.io/image-compressor/) |
+| 🧘 **CalmBreath** | Guided breathing, box/4-7-8 patterns and streaks | [Open](https://siddhesh3586.github.io/meditation-app/) |
+| 📏 **UnitConvert Pro** | 63 units incl. quintal, tola, guntha and gaj | [Open](https://siddhesh3586.github.io/unit-converter/) |
 
 ### 📚 Learn & Create (8)
 
 | Project | What it does | Live |
 |---|---|---|
-| 💍 **ShaadiDost** | Wedding invitation maker — 4 themes, countdown, guest link + RSVP | [Open](https://siddhesh3586.github.io/wedding-invitation/) |
-| ⌨️ **TypeDost** | Typing speed test — WPM, accuracy and visual keyboard | [Open](https://siddhesh3586.github.io/typing-speed-test/) |
-| 🃏 **YaadDost** | 3D flip flashcards, streaks and quiz mode | [Open](https://siddhesh3586.github.io/study-flashcards/) |
-| 🎨 **ChitraDost** | Drawing canvas — brushes, shapes, fill, templates, gallery | [Open](https://siddhesh3586.github.io/drawing-canvas/) |
-| ✎ **Likho** | Markdown editor — live preview, templates, export | [Open](https://siddhesh3586.github.io/markdown-editor/) |
-| 🎨 **RangDost** | Color palette generator — 8 harmony modes, lock and save | [Open](https://siddhesh3586.github.io/color-palette-generator/) |
+| 💍 **WeddingInvite Studio** | Wedding invitation maker — 4 themes, countdown, guest link + RSVP | [Open](https://siddhesh3586.github.io/wedding-invitation/) |
+| ⌨️ **TypeMetrics** | Typing speed test — WPM, accuracy and visual keyboard | [Open](https://siddhesh3586.github.io/typing-speed-test/) |
+| 🃏 **RecallCards** | 3D flip flashcards, streaks and quiz mode | [Open](https://siddhesh3586.github.io/study-flashcards/) |
+| 🎨 **SketchLab** | Drawing canvas — brushes, shapes, fill, templates, gallery | [Open](https://siddhesh3586.github.io/drawing-canvas/) |
+| ✎ **Markdown Studio** | Markdown editor — live preview, templates, export | [Open](https://siddhesh3586.github.io/markdown-editor/) |
+| 🎨 **Chroma Studio** | Color palette generator — 8 harmony modes, lock and save | [Open](https://siddhesh3586.github.io/color-palette-generator/) |
 | 🍳 **Recipe Finder** | 24 recipes, fridge matching, cooking mode and scaler | [Open](https://siddhesh3586.github.io/recipe-finder/) |
-| Aa **ShabdDost** | Text tools studio — count, readability, case and cleanup | [Open](https://siddhesh3586.github.io/text-tools/) |
+| Aa **TextStudio** | Text tools studio — count, readability, case and cleanup | [Open](https://siddhesh3586.github.io/text-tools/) |
 
 ### 🎮 Games & Fun (7)
 
 | Project | What it does | Live |
 |---|---|---|
-| 🧩 **JodDost 2048** | 2048 puzzle — swipe, undo, themes and goal ladder | [Open](https://siddhesh3586.github.io/2048-game/) |
-| 🐍 **SaanpDost** | Snake game — 3 modes, golden bonus, skins and top scores | [Open](https://siddhesh3586.github.io/snake-game/) |
+| 🧩 **TileMerge 2048 2048** | 2048 puzzle — swipe, undo, themes and goal ladder | [Open](https://siddhesh3586.github.io/2048-game/) |
+| 🐍 **Snake Arcade** | Snake game — 3 modes, golden bonus, skins and top scores | [Open](https://siddhesh3586.github.io/snake-game/) |
 | 🧠 **Quiz App** | 72 questions, daily challenge, streaks and lifelines | [Open](https://siddhesh3586.github.io/quiz-app/) |
-| 🏏 **ScoreDost** | Ball-by-ball cricket scoring with chase CRR/RRR | [Open](https://siddhesh3586.github.io/cricket-scoreboard/) |
+| 🏏 **CricketScore Pro** | Ball-by-ball cricket scoring with chase CRR/RRR | [Open](https://siddhesh3586.github.io/cricket-scoreboard/) |
 | 🎬 **Movie Watchlist** | 24 films, watchlist, ratings and a Tonight-picker | [Open](https://siddhesh3586.github.io/movie-watchlist/) |
 | 🪐 **Antariksh** | Animated solar system — tap a planet, hear its story | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
-| 🃏 **JodiDost** | Memory match — 3 levels, 4 desi themes, combo score, daily challenge | [Open](https://siddhesh3586.github.io/memory-game/) |
+| 🃏 **MemoryMatch** | Memory match — 3 levels, 4 desi themes, combo score, daily challenge | [Open](https://siddhesh3586.github.io/memory-game/) |
 
 ## 💻 Tech I Build With
 
