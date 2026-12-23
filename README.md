@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-58_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-59_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**58 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**59 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -18,17 +18,17 @@
      CELEBRATION MILESTONE — FUTURE EDITORS / DAILY RUNS:
      Update ONLY this block as the count rises toward 100:
      heading count, badge count, filled blocks (1 block = 10),
-     and the "58 / 100" text. Goal 100 by 30 Dec 2026.
+     and the "59 / 100" text. Goal 100 by 30 Dec 2026.
      ============================================================ -->
 <div align="center">
 
-## 🎉 58 Live Projects!
+## 🎉 59 Live Projects!
 
-[![Milestone](https://img.shields.io/badge/🎉_Milestone-58_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Milestone](https://img.shields.io/badge/🎉_Milestone-59_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
 
-**58 done · 42 to go** 🚀
+**59 done · 41 to go** 🚀
 
-`█████░░░░░` **58 / 100**
+`█████░░░░░` **59 / 100**
 
 **Next stop: 100 live projects by 30 Dec 2026** 🎯
 
@@ -59,7 +59,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🗂️ All 58 Projects, By Category
+## 🗂️ All 59 Projects, By Category
 
 ### 🤖 AI Products (6)
 
@@ -119,10 +119,11 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 🧘 **CalmBreath** | Guided breathing, box/4-7-8 patterns and streaks | [Open](https://siddhesh3586.github.io/meditation-app/) |
 | 📏 **UnitConvert Pro** | 63 units incl. quintal, tola, guntha and gaj | [Open](https://siddhesh3586.github.io/unit-converter/) |
 
-### 📚 Learn & Create (12)
+### 📚 Learn & Create (13)
 
 | Project | What it does | Live |
 |---|---|---|
+| 🐍 **PyForge** | Learn Python from absolute zero in simple Hinglish — 13 lessons, real Python in browser (Pyodide), exercises, quiz, playground | [Open](https://siddhesh3586.github.io/pyforge-learn-python/) |
 | @ **GlyphCast** | ASCII video studio — video/webcam/image to live ASCII art, 5 charsets, presets, PNG/WebM export | [Open](https://siddhesh3586.github.io/ascii-video-studio/) |
 | {;} **SnippetVault** | Code snippet manager — tags, Ctrl+K search, syntax highlighting, one-tap copy, JSON export | [Open](https://siddhesh3586.github.io/code-snippet-manager/) |
 | 📚 **BookVault** | Personal reading library — shelves, progress, star ratings, yearly goal, daily page log + insights | [Open](https://siddhesh3586.github.io/book-vault/) |
