@@ -123,7 +123,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 
 | Project | What it does | Live |
 |---|---|---|
-| 🐍 **PyForge** | Learn Python from absolute zero in simple Hinglish — 13 lessons, real Python in browser (Pyodide), exercises, quiz, playground | [Open](https://siddhesh3586.github.io/pyforge-learn-python/) |
+| 🐍 **PyForge** | Learn Python from absolute zero in simple English — 13 lessons, real Python in browser (Pyodide), exercises, quiz, playground | [Open](https://siddhesh3586.github.io/pyforge-learn-python/) |
 | @ **GlyphCast** | ASCII video studio — video/webcam/image to live ASCII art, 5 charsets, presets, PNG/WebM export | [Open](https://siddhesh3586.github.io/ascii-video-studio/) |
 | {;} **SnippetVault** | Code snippet manager — tags, Ctrl+K search, syntax highlighting, one-tap copy, JSON export | [Open](https://siddhesh3586.github.io/code-snippet-manager/) |
 | 📚 **BookVault** | Personal reading library — shelves, progress, star ratings, yearly goal, daily page log + insights | [Open](https://siddhesh3586.github.io/book-vault/) |
