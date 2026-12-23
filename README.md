@@ -66,6 +66,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 
 | Project | What it does | Live |
 |---|---|---|
+| 🏢 **ApexOS** | Autonomous AI company OS — AI CEO, 47 AI employees, 8 departments, order-to-website pipeline, approvals | [Open](https://siddhesh3586.github.io/autonomous-ai-company/) |
 | 🤖 **NEXUS AI** | Autonomous backend agent — Hinglish/English commands, Approval Center, audit logs | [Open](https://siddhesh3586.github.io/nexus-ai/) |
 | 🏠 **FlatLink** | AI WhatsApp real-estate SaaS — property details in, shareable property website out | [Open](https://siddhesh3586.github.io/flatlink/) |
 | 🎬 **VIRALCUT AI** | Automatic video clipping platform — long videos in, viral clips out | [Open](https://siddhesh3586.github.io/viralcut-ai/) |
