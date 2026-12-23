@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-55_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-56_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**55 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**56 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -18,17 +18,17 @@
      CELEBRATION MILESTONE — FUTURE EDITORS / DAILY RUNS:
      Update ONLY this block as the count rises toward 100:
      heading count, badge count, filled blocks (1 block = 10),
-     and the "55 / 100" text. Goal 100 by 30 Dec 2026.
+     and the "56 / 100" text. Goal 100 by 30 Dec 2026.
      ============================================================ -->
 <div align="center">
 
-## 🎉 55 Live Projects!
+## 🎉 56 Live Projects!
 
-[![Milestone](https://img.shields.io/badge/🎉_Milestone-55_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Milestone](https://img.shields.io/badge/🎉_Milestone-56_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
 
-**55 done · 45 to go** 🚀
+**56 done · 44 to go** 🚀
 
-`█████░░░░░` **55 / 100**
+`█████░░░░░` **56 / 100**
 
 **Next stop: 100 live projects by 30 Dec 2026** 🎯
 
@@ -59,7 +59,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🗂️ All 55 Projects, By Category
+## 🗂️ All 56 Projects, By Category
 
 ### 🤖 AI Products (6)
 
@@ -85,10 +85,11 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📝 **Resume Builder** | Live A4 preview, 4 templates and completeness checklist | [Open](https://siddhesh3586.github.io/resume-builder/) |
 | 📌 **TaskBoard** | Kanban to-do board — drag, search and get kaam done | [Open](https://siddhesh3586.github.io/kaamboard/) |
 
-### 💰 Money & Finance (8)
+### 💰 Money & Finance (9)
 
 | Project | What it does | Live |
 |---|---|---|
+| ↻ **Renewly** | Subscription tracker — monthly burn, renewal queue, budget meter, forgotten-plan savings | [Open](https://siddhesh3586.github.io/subscription-tracker/) |
 | 🧾 **TaxWise** | Income tax calculator — old vs new regime FY 2025–26, 87A rebate, break-even deductions, slab breakdown | [Open](https://siddhesh3586.github.io/income-tax-calculator/) |
 | 💰 **Expense Tracker** | Income/expense tracking with category bars and search | [Open](https://siddhesh3586.github.io/expense-tracker/) |
 | 🏦 **EMI Planner** | Loan EMI, interest and amortisation — bina headache | [Open](https://siddhesh3586.github.io/emi-calculator/) |
