@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-63_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-64_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**63 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**64 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -18,17 +18,17 @@
      CELEBRATION MILESTONE — FUTURE EDITORS / DAILY RUNS:
      Update ONLY this block as the count rises toward 100:
      heading count, badge count, filled blocks (1 block = 10),
-     and the "63 / 100" text. Goal 100 by 30 Dec 2026.
+     and the "64 / 100" text. Goal 100 by 30 Dec 2026.
      ============================================================ -->
 <div align="center">
 
-## 🎉 63 Live Projects!
+## 🎉 64 Live Projects!
 
-[![Milestone](https://img.shields.io/badge/🎉_Milestone-63_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Milestone](https://img.shields.io/badge/🎉_Milestone-64_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
 
-**63 done · 37 to go** 🚀
+**64 done · 36 to go** 🚀
 
-`██████░░░░` **63 / 100**
+`██████░░░░` **64 / 100**
 
 **Next stop: 100 live projects by 30 Dec 2026** 🎯
 
@@ -60,7 +60,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🗂️ All 63 Projects, By Category
+## 🗂️ All 64 Projects, By Category
 
 ### 🤖 AI Products (7)
 
@@ -102,10 +102,11 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 🌱 **WealthSIP** | SIP & wealth planner — step-up, crorepati goal, growth chart | [Open](https://siddhesh3586.github.io/sip-calculator/) |
 | 🏠 **Airbnb Insights** | Power BI-style Airbnb analytics — pricing, occupancy, DAX measures, seasonal insights | [Open](https://siddhesh3586.github.io/airbnb-dashboard/) |
 
-### 🧰 Everyday Tools (16)
+### 🧰 Everyday Tools (17)
 
 | Project | What it does | Live |
 |---|---|---|
+| 🌤️ **SkyCast** | Live weather studio — real Open-Meteo conditions, 24h curve, 7-day forecast, AQI/UV, plan-your-day outdoor score, saved cities | [Open](https://siddhesh3586.github.io/skycast-weather/) |
 | ▦ **QRForge** | QR code studio — Link/Wi-Fi/UPI/vCard/email/SMS QR, custom colours, poster PNG export, density meter, saved list | [Open](https://siddhesh3586.github.io/qrforge/) |
 | 🌿 **PlantPulse** | Plant care tracker — watering queue, health meters, 7-day schedule, leaf doctor | [Open](https://siddhesh3586.github.io/plant-care-tracker/) |
 | 🎧 **SoundScape** | Ambient sound mixer — rain/ocean/forest/fire synthesized live with WebAudio, presets, sleep timer, saved mixes (project #50) | [Open](https://siddhesh3586.github.io/soundscape-mixer/) |
