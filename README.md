@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-73_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-74_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**73 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**74 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -22,13 +22,13 @@
      ============================================================ -->
 <div align="center">
 
-## 🎉 73 Live Projects!
+## 🎉 74 Live Projects!
 
-[![Milestone](https://img.shields.io/badge/🎉_Milestone-73_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Milestone](https://img.shields.io/badge/🎉_Milestone-74_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
 
-**73 done · 27 to go** 🚀
+**74 done · 26 to go** 🚀
 
-`███████░░░` **73 / 100**
+`███████░░░` **74 / 100**
 
 **Next stop: 100 live projects by 30 Dec 2026** 🎯
 
@@ -60,7 +60,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🗂️ All 73 Projects, By Category
+## 🗂️ All 74 Projects, By Category
 
 ### 🤖 AI Products (7)
 
@@ -102,10 +102,11 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 🌱 **WealthSIP** | SIP & wealth planner — step-up, crorepati goal, growth chart | [Open](https://siddhesh3586.github.io/sip-calculator/) |
 | 🏠 **Airbnb Insights** | Power BI-style Airbnb analytics — pricing, occupancy, DAX measures, seasonal insights | [Open](https://siddhesh3586.github.io/airbnb-dashboard/) |
 
-### 🧰 Everyday Tools (21)
+### 🧰 Everyday Tools (22)
 
 | Project | What it does | Live |
 |---|---|---|
+| 🏷️ **ScanShelf** | Barcode scanner & shelf inventory — real camera EAN-13/UPC scanning, check-digit validation with worked maths, GS1 origin decode, shelf receipt with quantities/value/low-stock, CSV export, EAN-13 label maker with PNG download | [Open](https://siddhesh3586.github.io/scanshelf-barcode/) |
 | 👣 **StepBeat** | Motion pedometer & cadence coach — real phone motion-sensor step detection with live signal graph, goal ring, distance/calories/cadence, 500-step splits, metronome coach, 7-day history, simulation mode | [Open](https://siddhesh3586.github.io/stepbeat-pedometer/) |
 | 📐 **LevelCraft** | Spirit level & clinometer — live bubble vial from the phone motion sensor, degrees/slope %/mm-per-metre/roof pitch, target-angle mode, zero calibration, saved measurement log | [Open](https://siddhesh3586.github.io/levelcraft-spirit-level/) |
 | ☀️ **SunPath** | Solar almanac & shadow compass — drag the sun along its arc, sunrise/golden hour/solar noon/sunset from real NOAA maths, shadow direction + length, photo-light score, year-in-daylight chart, saved spots | [Open](https://siddhesh3586.github.io/sunpath-solar/) |
