@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-74_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-75_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**74 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**75 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -22,13 +22,13 @@
      ============================================================ -->
 <div align="center">
 
-## 🎉 74 Live Projects!
+## 🎉 75 Live Projects!
 
-[![Milestone](https://img.shields.io/badge/🎉_Milestone-74_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Milestone](https://img.shields.io/badge/🎉_Milestone-75_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
 
-**74 done · 26 to go** 🚀
+**75 done · 25 to go** 🚀
 
-`███████░░░` **74 / 100**
+`███████░░░` **75 / 100**
 
 **Next stop: 100 live projects by 30 Dec 2026** 🎯
 
@@ -60,7 +60,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🗂️ All 74 Projects, By Category
+## 🗂️ All 75 Projects, By Category
 
 ### 🤖 AI Products (7)
 
@@ -152,10 +152,11 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | Aa **TextStudio** | Text tools studio — count, readability, case and cleanup | [Open](https://siddhesh3586.github.io/text-tools/) |
 | 🧱 **Siddhesh Studio** | Playful personal portfolio — featured work, story, dark mode | [Open](https://siddhesh3586.github.io/siddhesh-studio/) |
 
-### 🎮 Games & Fun (9)
+### 🎮 Games & Fun (10)
 
 | Project | What it does | Live |
 |---|---|---|
+| 🫨 **ShakeLab** | Motion physics playground — real phone shake detection (g-force) driving 40 colliding balls in a soda-bottle chamber, planetary gravity Zero-G→Jupiter, tilt gravity, 10-second shake challenge, simulation + drag-to-fling fallback | [Open](https://siddhesh3586.github.io/shakelab-physics/) |
 | ♞ **Knightline** | Chess studio — full-rules engine vs a thinking computer (3 strengths), 2-player, mate-in-one puzzles, scoresheet, eval bar, PGN | [Open](https://siddhesh3586.github.io/knightline-chess/) |
 | 🧩 **TileMerge 2048 2048** | 2048 puzzle — swipe, undo, themes and goal ladder | [Open](https://siddhesh3586.github.io/2048-game/) |
 | 🐍 **Snake Arcade** | Snake game — 3 modes, golden bonus, skins and top scores | [Open](https://siddhesh3586.github.io/snake-game/) |
