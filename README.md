@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-75_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-76_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**75 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**76 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -22,13 +22,13 @@
      ============================================================ -->
 <div align="center">
 
-## 🎉 75 Live Projects!
+## 🎉 76 Live Projects!
 
-[![Milestone](https://img.shields.io/badge/🎉_Milestone-75_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Milestone](https://img.shields.io/badge/🎉_Milestone-76_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
 
-**75 done · 25 to go** 🚀
+**76 done · 24 to go** 🚀
 
-`███████░░░` **75 / 100**
+`███████░░░` **76 / 100**
 
 **Next stop: 100 live projects by 30 Dec 2026** 🎯
 
@@ -60,7 +60,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🗂️ All 75 Projects, By Category
+## 🗂️ All 76 Projects, By Category
 
 ### 🤖 AI Products (7)
 
@@ -74,10 +74,11 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 🎙️ **Speedu Voice** | Hindi/English voice assistant — opens sites, notes, reminders, search | [Open](https://siddhesh3586.github.io/speedu-voice/) |
 | 💡 **AI Prompt Library** | Searchable prompt collection with categories and one-tap copy | [Open](https://siddhesh3586.github.io/ai-prompt-library/) |
 
-### 💼 Business & SaaS (9)
+### 💼 Business & SaaS (10)
 
 | Project | What it does | Live |
 |---|---|---|
+| 🏋️ **GymFlow** | WhatsApp gym automation — chat commands (paid/report/due) run the fees ledger with auto-renew + receipt, QR join card, 7/3/1-day reminder previews, UPI payment links, PIN dashboard + CSV; WhatsApp Cloud API worker + Supabase schema kit for Phase 2 | [Open](https://siddhesh3586.github.io/gymflow-whatsapp-automation/) |
 | ◷ **MeetingMeter** | Live meeting cost ticker — burn rate, agenda timer, decisions log, efficiency score, history chart | [Open](https://siddhesh3586.github.io/meeting-meter/) |
 | 🎯 **CareerTrack** | Job application tracker — wishlist-to-offer pipeline, follow-up queue, response-rate insights, CSV export | [Open](https://siddhesh3586.github.io/job-application-tracker/) |
 | 🧾 **FormCraft** | Form & survey builder — 10 field types, templates, share link, responses + CSV export | [Open](https://siddhesh3586.github.io/form-builder/) |
