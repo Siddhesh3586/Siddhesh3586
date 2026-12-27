@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-81_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-82_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**81 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**82 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -22,13 +22,13 @@
      ============================================================ -->
 <div align="center">
 
-## 🎉 81 Live Projects!
+## 🎉 82 Live Projects!
 
-[![Milestone](https://img.shields.io/badge/🎉_Milestone-81_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Milestone](https://img.shields.io/badge/🎉_Milestone-82_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
 
-**81 done · 19 to go** 🚀
+**82 done · 18 to go** 🚀
 
-`████████░░` **81 / 100**
+`████████░░` **82 / 100**
 
 **Next stop: 100 live projects by 30 Dec 2026** 🎯
 
@@ -60,7 +60,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🗂️ All 81 Projects, By Category
+## 🗂️ All 82 Projects, By Category
 
 ### 🤖 AI Products (7)
 
@@ -131,10 +131,11 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 🧘 **CalmBreath** | Guided breathing, box/4-7-8 patterns and streaks | [Open](https://siddhesh3586.github.io/meditation-app/) |
 | 📏 **UnitConvert Pro** | 63 units incl. quintal, tola, guntha and gaj | [Open](https://siddhesh3586.github.io/unit-converter/) |
 
-### 📚 Learn & Create (21)
+### 📚 Learn & Create (22)
 
 | Project | What it does | Live |
 |---|---|---|
+| 🎚️ **WaveField** | 3D audio visualizer studio — 4 loops synthesised live with WebAudio (lo-fi, synthwave, hand-drum, jazz; no audio files), real FFT analyser painting a 3D frequency terrain / orbit rings / wave ribbon on canvas (drag-orbit, no WebGL), mic + audio-file input on-device, dominant-note + band meters, beat flash, palettes, PNG snapshot | [Live](https://siddhesh3586.github.io/wavefield-3d-audio/) · [Code](https://github.com/Siddhesh3586/wavefield-3d-audio) |
 | 🌐 **GlobePulse** | Live 3D world atlas — drag a dotted globe with a real day/night terminator from the sun's actual position, 24 city clocks (IANA/DST), great-circle route lab (distance/bearing/flight time), ±12h time scrub, favourites + share links | [Live](https://siddhesh3586.github.io/globepulse-3d-atlas/) · [Code](https://github.com/Siddhesh3586/globepulse-3d-atlas) |
 | 🛋️ **OrbitRoom** | 3D room planner — drag furniture on the floor plan and the room rebuilds in orbitable 3D, overlap warnings, layout score /100 with designer tips, wall colours/floors/sunlight, budget estimate, saved layouts + shareable link | [Live](https://siddhesh3586.github.io/orbitroom-3d-planner/) · [Code](https://github.com/Siddhesh3586/orbitroom-3d-planner) |
 | ⛰️ **TerraForge** | Procedural 3D terrain studio — one seed generates a whole landscape (value-noise fBm + ridge folding), drag-orbit + flyover, flood valleys with water level, contour survey map with elevation pins, 6 landforms, saved worlds + PNG export | [Live](https://siddhesh3586.github.io/terraforge-3d-terrain/) · [Code](https://github.com/Siddhesh3586/terraforge-3d-terrain) |
