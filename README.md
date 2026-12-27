@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-84_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-85_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**84 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**85 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -22,13 +22,13 @@
      ============================================================ -->
 <div align="center">
 
-## 🎉 84 Live Projects!
+## 🎉 85 Live Projects!
 
-[![Milestone](https://img.shields.io/badge/🎉_Milestone-84_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Milestone](https://img.shields.io/badge/🎉_Milestone-85_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
 
-**84 done · 16 to go** 🚀
+**85 done · 15 to go** 🚀
 
-`████████░░` **84 / 100**
+`████████░░` **85 / 100**
 
 **Next stop: 100 live projects by 30 Dec 2026** 🎯
 
@@ -60,12 +60,13 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🗂️ All 84 Projects, By Category
+## 🗂️ All 85 Projects, By Category
 
-### 🤖 AI Products (8)
+### 🤖 AI Products (9)
 
 | Project | What it does | Live |
 |---|---|---|
+| ∿ **MoodText** | Sentiment ML lab — Naive Bayes reads English + Hinglish mood, polygraph trace, teach mode, self-test | [Open](https://siddhesh3586.github.io/moodtext-ml/) |
 | ✒️ **InkMind** | Handwriting ML lab — draw a digit, real kNN model reads it, shows neighbours, learns your style | [Open](https://siddhesh3586.github.io/inkmind-ml/) |
 | 🏢 **ApexOS** | Autonomous AI company OS — AI CEO, 47 AI employees, 8 departments, order-to-website pipeline, approvals | [Open](https://siddhesh3586.github.io/autonomous-ai-company/) |
 | 🤖 **NEXUS AI** | Autonomous backend agent — Hinglish/English commands, Approval Center, audit logs | [Open](https://siddhesh3586.github.io/nexus-ai/) |
