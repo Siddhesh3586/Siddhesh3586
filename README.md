@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-93_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-94_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**93 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**94 live projects** and counting · 5 new websites every day · Everything below is clickable and working
 
 </div>
 
@@ -22,13 +22,13 @@
      ============================================================ -->
 <div align="center">
 
-## 🎉 93 Live Projects!
+## 🎉 94 Live Projects!
 
-[![Milestone](https://img.shields.io/badge/🎉_Milestone-93_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Milestone](https://img.shields.io/badge/🎉_Milestone-94_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
 
-**93 done · 7 to go** 🚀
+**94 done · 6 to go** 🚀
 
-`█████████░` **93 / 100**
+`█████████░` **94 / 100**
 
 **Next stop: 100 live projects by 30 Dec 2026** 🎯
 
@@ -60,7 +60,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🗂️ All 93 Projects, By Category
+## 🗂️ All 94 Projects, By Category
 
 ### 🤖 AI Products (12)
 
@@ -140,10 +140,11 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 🧘 **CalmBreath** | Guided breathing, box/4-7-8 patterns and streaks | [Open](https://siddhesh3586.github.io/meditation-app/) |
 | 📏 **UnitConvert Pro** | 63 units incl. quintal, tola, guntha and gaj | [Open](https://siddhesh3586.github.io/unit-converter/) |
 
-### 📚 Learn & Create (24)
+### 📚 Learn & Create (25)
 
 | Project | What it does | Live |
 |---|---|---|
+| Aa **FontPair** | Type specimen studio on a foundry proofing desk — 18 curated heading+body pairings, editable live proof, size/leading/tracking bench, ink-and-paper WCAG contrast verdict, transparent studio score, type-scale press, CSS/Google-Fonts-link/Tailwind/share-link export, saved drawer in localStorage | [Live](https://siddhesh3586.github.io/fontpair-type-studio/) · [Code](https://github.com/Siddhesh3586/fontpair-type-studio) |
 | ☎ **ProbeDesk** | API test bench on a vintage telephone exchange — real HTTP requests with params/headers/body/auth, {{variables}}, pass/fail assertion lamps (status/contains/JSON path/time), JSON tree + path pull, diff vs previous reply, collections in localStorage, cURL import/export, labelled offline mock line | [Live](https://siddhesh3586.github.io/probedesk-api-bench/) · [Code](https://github.com/Siddhesh3586/probedesk-api-bench) |
 | .* **RegexLab** | Regex pattern workshop — live match highlighting, plain-English pattern explainer, capture-group inspector, replace preview, self-proving Indian-format library (mobile/PAN/IFSC/UPI/GSTIN), JS/Python/Java/PHP export; matching sandboxed in a worker with 800 ms ReDoS cut-off, zero upload | [Live](https://siddhesh3586.github.io/regexlab-pattern-workshop/) · [Code](https://github.com/Siddhesh3586/regexlab-pattern-workshop) |
 | 🎚️ **WaveField** | 3D audio visualizer studio — 4 loops synthesised live with WebAudio (lo-fi, synthwave, hand-drum, jazz; no audio files), real FFT analyser painting a 3D frequency terrain / orbit rings / wave ribbon on canvas (drag-orbit, no WebGL), mic + audio-file input on-device, dominant-note + band meters, beat flash, palettes, PNG snapshot | [Live](https://siddhesh3586.github.io/wavefield-3d-audio/) · [Code](https://github.com/Siddhesh3586/wavefield-3d-audio) |
