@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=I+build+premium+websites+%F0%9F%9A%80;5+new+live+projects+every+day+%E2%9A%A1;AI+products+%C2%B7+WhatsApp+automation+%C2%B7+SaaS;Mobile-first.+Fast.+Beautiful." alt="Typing animation"/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-99_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-100_Projects-16A34A?style=for-the-badge)](https://siddhesh3586.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhesh3586-181717?style=for-the-badge&logo=github)](https://github.com/Siddhesh3586)
 [![Instagram](https://img.shields.io/badge/Instagram-sid.onlyfriends_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sid.onlyfriends_)
 
 ### ⚡ I build premium, mobile-first websites and AI products — and ship them live.
 
-**99 live projects** and counting · 5 new websites every day · Everything below is clickable and working
+**100 live projects — century complete!** 💯 Shipped 17–30 December 2026 · Everything below is clickable and working
 
 </div>
 
@@ -22,15 +22,15 @@
      ============================================================ -->
 <div align="center">
 
-## 🎉 99 Live Projects!
+## 💯 100 Live Projects — Century Complete!
 
-[![Milestone](https://img.shields.io/badge/🎉_Milestone-99_Live_Projects-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
+[![Milestone](https://img.shields.io/badge/💯_Milestone-100_Live_Projects_Century_Complete-FF6B4A?style=for-the-badge)](https://siddhesh3586.github.io/)
 
-**99 done · 1 to go** 🚀
+**100 done · 0 to go** 🏏 Not out!
 
-`█████████░` **99 / 100**
+`██████████` **100 / 100**
 
-**Next stop: 100 live projects by 30 Dec 2026** 🎯
+**Century complete on 30 Dec 2026 — project #100 is [Century](https://siddhesh3586.github.io/century-100/), the stadium holding all hundred** 🎉
 
 [🤖 NEXUS AI](https://siddhesh3586.github.io/nexus-ai/) · [🏠 FlatLink](https://siddhesh3586.github.io/flatlink/) · [🏠 Airbnb Insights](https://siddhesh3586.github.io/airbnb-dashboard/) · [🍜 Wok & Flame](https://siddhesh3586.github.io/wok-flame-game/) · [🪐 Antariksh](https://siddhesh3586.github.io/solar-system-explorer/)
 
@@ -60,7 +60,7 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 📄 **AskMyDoc** | In-browser RAG — ask questions, get cited answers from your document | [Open](https://siddhesh3586.github.io/askmydoc/) |
 | 🪐 **Antariksh** | Animated interactive solar system explorer | [Open](https://siddhesh3586.github.io/solar-system-explorer/) |
 
-## 🗂️ All 99 Projects, By Category
+## 🗂️ All 100 Projects, By Category
 
 ### 🤖 AI Products (12)
 
@@ -140,10 +140,11 @@ New here? Try these three first: [🤖 **NEXUS AI**](https://siddhesh3586.github
 | 🧘 **CalmBreath** | Guided breathing, box/4-7-8 patterns and streaks | [Open](https://siddhesh3586.github.io/meditation-app/) |
 | 📏 **UnitConvert Pro** | 63 units incl. quintal, tola, guntha and gaj | [Open](https://siddhesh3586.github.io/unit-converter/) |
 
-### 📚 Learn & Create (30)
+### 📚 Learn & Create (31)
 
 | Project | What it does | Live |
 |---|---|---|
+| 💯 **Century** | Project #100 — all 100 live projects in one floodlit stadium: gold count-up, confetti cannon, project roulette, searchable Hundred wall with visited stamps, era-by-era stepper and a downloadable share card; the page itself is the hundredth project | [Live](https://siddhesh3586.github.io/century-100/) · [Code](https://github.com/Siddhesh3586/century-100) |
 | 📌 **ThankYou Wall** | Gratitude corkboard for the road to 100 — 18 seeded thank-you notes (People/Tools/Moments/Future), pin your own sticky note with live preview, hearts + search + filters, random spotlight and shareable per-note links; visitor notes stay in local storage; finale #99 | [Live](https://siddhesh3586.github.io/thankyou-wall/) · [Code](https://github.com/Siddhesh3586/thankyou-wall) |
 | ✦ **PosterForge** | Risograph poster studio — two-ink duotone press with six templates, editable words, halftone/grain/misregistration controls, four layouts, print-ready PNG export (post/square/story), local press shelf + share links; finale #98 | [Live](https://siddhesh3586.github.io/posterforge-riso-studio/) · [Code](https://github.com/Siddhesh3586/posterforge-riso-studio) |
 | ▦ **StatsWall** | Mosaic data wall of the road to 100 — one tile per live project, 97 grouted in by category with 3 dashed ghost tiles for #98, #99 and Century #100, category share readout, seven capability eras, pace lab projecting the next target; finale #97 | [Live](https://siddhesh3586.github.io/statswall-data-wall/) · [Code](https://github.com/Siddhesh3586/statswall-data-wall) |
